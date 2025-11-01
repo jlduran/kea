@@ -40,7 +40,7 @@
     "authentication": {
         "type": "basic",
         "realm": "Kea Control Agent",
-        "directory": "/etc/kea",
+        "directory": "@sysconfdir@/@PACKAGE@",
         "clients": [
             {
                 "user-file": "kea-api-user",

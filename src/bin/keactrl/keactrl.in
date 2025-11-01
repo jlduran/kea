@@ -95,7 +95,7 @@ usage() {
 # be read the function exists with a error message. Note the PID file name
 # is always returned in $_pid_file.
 
-# There are some variables set in /etc/kea/keactrl.conf that's included here.
+# There are some variables set in /@sysconfdir@/@PACKAGE@/keactrl.conf that's included here.
 # Since we run shellcheck against keactrl.in rather than an installed file,
 # we get false warnings about the variable being referenced but not assigned.
 get_pid_from_file() {
